@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Natália Sousa Confeitaria Artesanal · Franca</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Figtree:wght@400;500;700&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
+<style>
+:root{--ch:#2a1610;--ch2:#3b2018;--cr:#f7ecde;--bl:#e9b9bd;--ou:#c9a059;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--ch);color:var(--cr);line-height:1.5;padding-bottom:84px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--m)}
+.script{font-family:'Monsieur La Doulaise',cursive;font-weight:400}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:700;line-height:1.05}
+.btn{display:inline-block;background:var(--bl);color:var(--ch);font-weight:700;text-decoration:none;padding:15px 24px;border-radius:4px}
+.btn.o{background:none;color:var(--cr);border:1.5px solid var(--ou)}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ou);font-weight:700}
+/* topo */
+header.top{padding:18px 0}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:2.3rem;line-height:1;color:var(--bl)}
+.logo small{display:block;font-family:Figtree;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ou);margin-top:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;padding-bottom:46px}
+.hero .ph{aspect-ratio:1/.9;overflow:hidden;border-radius:2px}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-size:clamp(2.5rem,11vw,4.6rem);font-style:normal}
+.hero h1 em{color:var(--bl);font-weight:500}
+.hero p{margin:16px 0 24px;max-width:34ch;color:#e9d9c6}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.nota{margin-top:22px;font-size:.9rem;color:var(--ou)}
+/* camadas */
+.cut{display:block;width:100%;height:84px;object-fit:cover}
+section.l{padding:60px 0}
+.l.cr{background:var(--cr);color:var(--ch)}
+.l.bl{background:var(--bl);color:var(--ch)}
+.l.ch2{background:var(--ch2)}
+.l h2{font-size:clamp(2rem,8vw,3.2rem);margin:8px 0 12px}
+.l .lead{max-width:46ch;margin-bottom:34px;opacity:.9}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;color:var(--ch);display:flex;flex-direction:column;min-width:0;border-radius:2px;overflow:hidden;box-shadow:0 10px 24px -14px rgba(42,22,16,.5)}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.card .b{padding:13px 13px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1.08rem}
+.card p{font-size:.84rem;opacity:.8}
+.card a{margin-top:auto;padding-top:8px;font-weight:700;font-size:.88rem;color:#a2343f;text-decoration:none}
+.card.wide{grid-column:1/-1}
+.card.wide img{aspect-ratio:16/10}
+/* casa */
+.casa{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;align-items:center}
+.casa img{border-radius:2px;width:100%}
+.casa h2{margin-top:4px}
+.pq{font-family:Fraunces,serif;font-style:italic;font-size:1.35rem;margin-top:18px;color:var(--ou)}
+/* pedir */
+.steps{display:grid;gap:14px;margin:26px 0 30px;counter-reset:s}
+.steps div{counter-increment:s;padding:16px 18px 16px 62px;position:relative;background:rgba(255,255,255,.5);border-left:4px solid var(--ch)}
+.steps div:before{content:counter(s);position:absolute;left:18px;top:10px;font-family:Fraunces;font-size:2rem;font-weight:700}
+.end{display:grid;gap:6px}
+footer{padding:36px 0 30px;text-align:center}
+footer .logo{font-size:2.8rem}
+.fix{position:fixed;left:16px;right:16px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .35s;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.fix.on{transform:none}
+@media(min-width:820px){
+ body{padding-bottom:0}
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:56px;padding-bottom:70px}
+ .hero .ph{order:2;aspect-ratio:1/1}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+ .card.wide{grid-column:span 1}.card.wide img{aspect-ratio:4/5}
+ .casa{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px}
+ .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fix{display:none}
+ .cut{height:120px}
+}
+@media(prefers-reduced-motion:reduce){.fix{transition:none}}
+</style>
+<link rel="stylesheet" href="kit.css"><style>.kx,.kx *{box-sizing:border-box}.kx{position:relative;font-family:Figtree, system-ui, sans-serif;font-size:16px;line-height:1.55;text-align:left;width:100vw;margin:0 0 0 calc(50% - 50vw);max-width:none;grid-column:1/-1}html,body{overflow-x:clip}
+.kx-b{padding:clamp(68px,9vw,128px) clamp(22px,10.56vw,152px);margin:0}@media(min-width:1500px){.kx-b{padding-left:calc(50vw - 568px);padding-right:calc(50vw - 568px)}}
+.kx h2{font-family:Fraunces, serif;font-weight:700;font-style:normal;text-transform:none;font-size:clamp(32px,3.56vw,51px);line-height:1.1;margin:0 0 clamp(28px,4vw,52px);padding:0;color:inherit;text-align:left;text-wrap:balance;max-width:none;background:none;border:0}
+.kx p{margin:0;max-width:36em;color:inherit;font-size:inherit;opacity:1;text-align:left}.kx-e{background:rgb(42,22,16);color:rgb(255,255,255)}.kx-m{background:rgb(233,185,189);color:rgb(42,22,16)}.kx-q{background:rgb(42,22,16);color:rgb(247,236,222)}
+.kx-d{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(36px,4vw,60px) 32px}.kx figure{margin:0;padding:18px 0 0;border-top:1px solid currentColor;grid-column:span 2}.kx figure:first-child{grid-column:1/-1}.kx-3 figure{grid-column:span 3}.kx-2 figure{grid-column:1/-1}
+.kx blockquote{margin:0;padding:0;border:0;font-family:inherit;font-size:1.12em;line-height:1.45;color:inherit;font-style:normal;background:none}.kx figure:first-child blockquote{font-size:clamp(25px,3.1vw,44px);line-height:1.22;max-width:24em;text-wrap:balance}.kx figcaption{margin-top:14px;font-size:15px;font-weight:600;color:inherit}
+.kx-m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start}.kx form{background:#fff;color:rgb(24,20,20);padding:clamp(20px,3vw,40px);display:grid;gap:12px;margin:0;width:100%;max-width:none;border:0;border-radius:0;box-shadow:none}
+.kx fieldset{border:0;padding:0;margin:0;min-width:0}.kx legend,.kx .kx-l{font-weight:600;padding:0;font-size:16px;margin:0;display:block;min-height:0;color:inherit}.kx-o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 6px}
+.kx .kx-o label{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;margin:0;border:1px solid rgb(24,20,20);line-height:1.2;font-size:16px;color:rgb(24,20,20);background:#fff;font-weight:400}.kx .kx-o label:has(:checked){background:rgb(233,185,189);color:rgb(42,22,16);border-color:rgb(233,185,189)}.kx-o label:has(:focus-visible){outline:3px solid;outline-offset:2px}
+.kx input[type=text]{font-family:inherit;border:1px solid rgb(24,20,20);border-radius:0;padding:8px 12px;background:#fff;color:rgb(24,20,20);margin:0}.kx input::placeholder{color:rgb(105,98,98)}.kx [data-msg]{border-left:3px solid rgb(233,185,189);padding-left:14px;min-height:4.7em}
+.kx a.kx-a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;background:rgb(233,185,189);color:rgb(42,22,16);font-weight:600;text-decoration:none;border:0;border-radius:4px;width:100%;text-align:center}
+.kx-q{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(48px,7vw,110px);align-items:start}.kx details{border:0;border-bottom:1px solid currentColor;padding:0;margin:0;background:none}.kx summary{font-weight:600;font-size:1.1em;padding:14px 0;line-height:1.3;color:inherit}.kx details p{padding:0 36px 20px 0}
+.kx table{width:100%;border-collapse:collapse;font-size:inherit;color:inherit}.kx th,.kx td{text-align:left;font-weight:400;padding:12px 0;border:0;border-bottom:1px solid currentColor;background:none;color:inherit}.kx td{text-align:right}.kx .kx-f{opacity:.72}
+@media(max-width:800px){.kx-m,.kx-q,.kx-d{grid-template-columns:minmax(0,1fr)}.kx figure,.kx figure:first-child{grid-column:1/-1}}</style></head>
+<body>
+<header class="top"><div class="wrap nav">
+ <div class="logo script">Natália Sousa<small>Confeitaria Artesanal</small></div>
+ <a class="btn o" href="#vitrine" style="padding:10px 16px;font-size:.85rem">Ver doces</a>
+</div></header>
+
+<div class="wrap hero">
+ <div>
+  <p class="eyebrow">Franca · SP</p>
+  <h1>Doce feito <em>camada por camada.</em></h1>
+  <p>Bolos, taças e panetones artesanais da Natália. Escolha o que quer e peça direto pelo WhatsApp.</p>
+  <div class="acts">
+   <a class="btn" href="https://wa.me/5516991210367?text=Oi%21%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido." >Pedir no WhatsApp</a>
+   <a class="btn o" href="#vitrine">Ver a vitrine</a>
+  </div>
+  <p class="nota">★ 5,0 · 198 avaliações no Google</p>
+ </div>
+ <div class="ph"><img src="img/f4.jpg" alt="Bolo de chocolate com cobertura espatulada e brigadeiros" width="1000" height="810"></div>
+</div>
+
+<img class="cut" src="img/s1.jpg" alt="" width="1000" height="200">
+
+<section class="l cr" id="vitrine"><div class="wrap">
+ <p class="eyebrow" style="color:#a2343f">A vitrine</p>
+ <h2>O que sai da cozinha da Natália</h2>
+ <p class="lead">Toque em “Pedir” e a mensagem já vai pronta para o WhatsApp. Valores e sabores a Natália passa na conversa.</p>
+ <div class="grid">
+  <article class="card wide"><img src="img/f2.jpg" alt="Pote de creme com morangos cobertos de chocolate" loading="lazy" width="1000" height="810"><div class="b"><h3>Pote com morangos e chocolate</h3><p>Camadas de creme e chocolate, coroadas de morangos.</p><a href="https://wa.me/5516991210367?text=Oi%21%20Quero%20pedir%20o%20pote%20com%20morangos%20e%20chocolate.">Pedir →</a></div></article>
+  <article class="card"><img src="img/taca1.jpg" alt="Taça de camadas com frutas vermelhas" loading="lazy" width="480" height="730"><div class="b"><h3>Taça de frutas vermelhas</h3><p>Creme, chocolate e fruta em camadas.</p><a href="https://wa.me/5516991210367?text=Oi%21%20Quero%20pedir%20a%20ta%C3%A7a%20de%20frutas%20vermelhas.">Pedir →</a></div></article>
+  <article class="card"><img src="img/taca2.jpg" alt="Taça de creme e chocolate em camadas" loading="lazy" width="440" height="730"><div class="b"><h3>Taça de creme e chocolate</h3><p>Camada fina de brownie, creme por cima.</p><a href="https://wa.me/5516991210367?text=Oi%21%20Quero%20pedir%20a%20ta%C3%A7a%20de%20creme%20e%20chocolate.">Pedir →</a></div></article>
+  <article class="card"><img src="img/panettone.jpg" alt="Panetone trufado com ganache e avelã" loading="lazy" width="560" height="810"><div class="b"><h3>Panetone trufado</h3><p>Ganache escorrendo e chocolate com avelã.</p><a href="https://wa.me/5516991210367?text=Oi%21%20Quero%20pedir%20o%20panetone%20trufado.">Pedir →</a></div></article>
+  <article class="card"><img src="img/bolo-brig.jpg" alt="Brigadeiros sobre bolo de chocolate" loading="lazy" width="620" height="560"><div class="b"><h3>Bolo de chocolate</h3><p>Cobertura cremosa e brigadeiros de granulado.</p><a href="https://wa.me/5516991210367?text=Oi%21%20Quero%20pedir%20o%20bolo%20de%20chocolate.">Pedir →</a></div></article>
+  <article class="card wide"><img src="img/f5.jpg" alt="Bolo branco com cobertura texturizada, detalhes dourados e docinhos" loading="lazy" width="1000" height="810"><div class="b"><h3>Bolo decorado</h3><p>Cobertura branca com toques dourados.</p><a href="https://wa.me/5516991210367?text=Oi%21%20Quero%20pedir%20um%20bolo%20decorado.">Pedir →</a></div></article>
+ </div>
+</div></section>
+
+<img class="cut" src="img/s2.jpg" alt="" width="1000" height="220">
+
+<section class="l ch2"><div class="wrap casa">
+ <img src="img/fatias.jpg" alt="Panetones fatiados mostrando o recheio de chocolate" loading="lazy" width="700" height="710">
+ <div>
+  <p class="eyebrow">Por dentro</p>
+  <h2>Bonito por fora, recheado por dentro</h2>
+  <p>Cada doce é montado à mão, na confeitaria da Natália em Franca. O recheio aparece quando a faca entra.</p>
+  <p class="pq">Nota 5, com 198 avaliações no Google.</p>
+ </div>
+</div></section>
+
+<img class="cut" src="img/s3.jpg" alt="" width="1000" height="240">
+
+<section class="l bl"><div class="wrap">
+ <p class="eyebrow" style="color:var(--ch)">Como pedir</p>
+ <h2>Três passos, sem complicação</h2>
+ <div class="steps">
+  <div><b>Escolha o doce</b><br>Na vitrine ou conte o que você imagina.</div>
+  <div><b>Chame no WhatsApp</b><br>A mensagem já vai pronta.</div>
+  <div><b>Combine com a Natália</b><br>Valores e detalhes você acerta na conversa.</div>
+ </div>
+ <a class="btn" style="background:var(--ch);color:var(--cr)" href="https://wa.me/5516991210367?text=Oi%21%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido.">Pedir no WhatsApp · (16) 99121-0367</a>
+</div></section>
+
+<img class="cut" src="img/s4.jpg" alt="" width="1000" height="230">
+
+<!--kx--><div class="kx"><div class="kx-b kx-e"><h2>Quem já veio conta</h2><div class="kx-d kx-4"><figure data-entra=sobe><blockquote>Excelente profissional, os bolos além de ser deliciosos são feitos com muito amor e carinho, super recomendo alta qualidade</blockquote><figcaption>Juliana C., no Google</figcaption></figure><figure><blockquote>Bolo veio perfeito, bem caprichado em cada detalhe e muito gostoso mesmo. Atendendimento muito bom também e entrega dentro do prazo.</blockquote><figcaption>Alessandro P., no Google</figcaption></figure><figure><blockquote>A Natália Sousa é um talento em pessoa. Suas mãos são abençoadas por Deus! Tudo que ela faz é lindoooo e muitooooo saboroso! Eu sempre a indico!</blockquote><figcaption>Ana G., no Google</figcaption></figure><figure><blockquote>Trabalho impecável!!! Todos amaram meu bolo, ficou do jeitinho que pedi. Inclusive deu vontade rs Parabéns pelo capricho! Com certeza daria mais estrelinhas se pudesse. Sucesso.</blockquote><figcaption>Josiane F., no Google</figcaption></figure></div></div><div class="kx-b kx-m"><div><h2>Monte o seu pedido</h2><p>Marque o que você quer. A mensagem se escreve sozinha e você só envia.</p></div><form data-pedido="5516991210367" data-oi="Oi! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que você quer?</legend><div class="kx-o"><label><input type="checkbox" value="pote com morangos e chocolate" checked>Pote com morangos e chocolate</label><label><input type="checkbox" value="taça de frutas vermelhas">Taça de frutas vermelhas</label><label><input type="checkbox" value="taça de creme e chocolate">Taça de creme e chocolate</label><label><input type="checkbox" value="panetone trufado">Panetone trufado</label><label><input type="checkbox" value="bolo de chocolate">Bolo de chocolate</label><label><input type="checkbox" value="bolo decorado">Bolo decorado</label></div></fieldset><label class="kx-l" for="kxd">Algum detalhe? (opcional)</label><input id="kxd" type="text" maxlength="160" placeholder="Para sábado, 10 pessoas" autocomplete="off"><p class="kx-l">Sua mensagem</p><p data-msg aria-live="polite">Oi! Vim pelo site e quero fazer um pedido.</p><a class="kx-a" data-btn data-envia href="https://wa.me/5516991210367?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div><div class="kx-b kx-q"><div><h2>Antes de vir</h2><div><details open><summary>Como eu faço um pedido?</summary><p>Escolha o que você quer aqui no site. O WhatsApp abre com a mensagem pronta e você só envia.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, junto com o que tem no dia.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp: a gente responde para o seu endereço.</p></details></div></div><div><h2>Horário</h2><table><tbody><tr><th scope="row">Segunda</th><td>9h às 19h</td></tr><tr><th scope="row">Terça</th><td>9h às 19h</td></tr><tr><th scope="row">Quarta</th><td>9h às 19h</td></tr><tr><th scope="row">Quinta</th><td>9h às 19h</td></tr><tr><th scope="row">Sexta</th><td>9h às 19h</td></tr><tr><th scope="row">Sábado</th><td>9h às 19h</td></tr><tr class=kx-f><th scope="row">Domingo</th><td>Fechado</td></tr></tbody></table></div></div></div><script>addEventListener("load",function(){var m=document.querySelector(".kx-m"),f=[].filter.call(document.querySelectorAll("a,div"),function(x){return getComputedStyle(x).position=="fixed"&&(/wa\.me/.test(x.href||"")||x.querySelector("a[href*='wa.me']"))});
+if(window.IntersectionObserver)new IntersectionObserver(function(e){f.forEach(function(x){x.style.visibility=e[0].isIntersecting?"hidden":""})}).observe(m)})</script><!--/kx--><section class="l"><div class="wrap end">
+ <p class="eyebrow">Onde estamos</p>
+ <h2>City Petrópolis, Franca</h2>
+ <p>R. Ernesto Silvio, 1220 · City Petrópolis, Franca - SP, 14409-597</p>
+ <p>Instagram: <a href="https://www.instagram.com/natalia.sousa26">@natalia.sousa26</a></p>
+</div></section>
+
+<footer><div class="logo script">Natália Sousa<small>Confeitaria Artesanal</small></div></footer>
+<a class="btn fix" id="fix" href="https://wa.me/5516991210367?text=Oi%21%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido.">Pedir no WhatsApp</a>
+<script>
+const f=document.getElementById('fix');
+const t=()=>f.classList.toggle('on',scrollY>500);addEventListener('scroll',t,{passive:true});t();
+</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
